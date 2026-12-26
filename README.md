@@ -1,61 +1,59 @@
-# Circles by DonDang · App para Android
+# Circles by DonDang · Android App
 
-**Tu red social privada, sin publicidad y sin rastreo.**
-Ya disponible como aplicación para Android (APK) y también en [https://dondang.cc](https://dondang.cc).
-
----
-
-## Descargar e instalar la app (APK)
-
-1. Entra en la sección [**Releases**](../../releases) de este repositorio y descarga el archivo `.apk` más reciente.
-2. Abre el archivo descargado desde tu teléfono Android.
-3. Si Android te pide permiso la primera vez, activa **Instalar aplicaciones de orígenes desconocidos** para tu navegador o gestor de archivos.
-4. Pulsa **Instalar** y abre **Circles** desde tu pantalla de inicio.
-
-> También puedes usar Circles desde cualquier navegador o instalarla como PWA en iOS y escritorio en [https://dondang.cc](https://dondang.cc).
+**Your private social network—no ads, no tracking.**
+Now available as an Android app (APK) and also at [https://dondang.cc](https://dondang.cc).
 
 ---
 
-## ¿Qué incluye Circles?
+## Downloading and installing the app (APK)
 
-### Círculos privados
-- Organiza a tus contactos en **círculos** personalizados (Familia, Amigos, Trabajo, etc.) con color propio.
-- Elige en cada publicación si la compartes en **Público** o **solo con un círculo concreto**.
-- Busca y añade personas fácilmente por nombre o `@usuario`.
+1. Go to the [**Releases**](../../releases) section of this repository and download the latest `.apk` file.
+2. Open the downloaded file on your Android phone.
+3. If prompted by Android, enable **Install apps from unknown sources** for your browser or file manager.
+4. Tap **Install** and open **Circles** from your home screen.
 
-### Feed centrado en tu gente
-- Tu muro prioriza lo que comparten tus **círculos**, tus **espacios** y las **páginas que sigues**.
-- Publica texto, fotos y emojis (**Twemoji**) con selector completo por categorías.
-- Desactiva los comentarios en tus publicaciones si lo prefieres y comenta usando **texto, emojis o fotos**.
+> You can also use Circles via any web browser, or install it as a PWA (Progressive Web App) on iOS or desktop by visiting [https://dondang.cc](https://dondang.cc).
 
-### Espacios (Comunidades)
-- Crea o únete a comunidades temáticas con su propio muro, icono, categoría y portada.
-- Espacios **abiertos** o **solo por invitación**, con filtros rápidos por categoría para descubrir nuevos grupos.
+---
 
-### Páginas y administración compartida
-- Crea páginas públicas para tus proyectos, negocios o creaciones con su propio `@usuario`, biografía, ubicación, web, avatar y portada.
-- **Administradores compartidos**: invita a otras personas para que puedan editar la página y publicar en su nombre.
-- Descubre páginas filtrando por categoría, con las páginas verificadas destacadas al principio.
+## What does Circles offer?
 
-### Insignias de Verificación
-Disponibles tanto para **perfiles** como para **páginas**:
-- **Particular · Check Azul** (`6,99 €/mes`)
-- **Empresa · Check Dorado** (`8,99 €/mes`)
-- **Gobierno / Cargo público · Check Gris** (solicitud directa integrada en la app mediante buzón de mensajes)
+### Private Circles
+- Organize your contacts into custom **circles** (Family, Friends, Work, etc.), each with its own color.
+- For every post, choose whether to share it **publicly** or **only with a specific circle**.
+- Easily search for and add people by name or `@username`.
 
-### Mensajes Directos (MD)
-- Chat privado en tiempo real con buscador de usuarios, avisos de mensajes sin leer y selector de emojis.
+### A feed focused on the people you know
+- Your feed prioritizes content shared by your **circles**, your **spaces**, and the **pages you follow**.
+- Post text, photos, and emojis (**Twemoji**) using a comprehensive, category-based selector.
+- Disable comments on your posts if you prefer, and engage in discussions using **text, emojis, or photos**.
 
-### Notificaciones Push y por correo
-- Recibe avisos en el móvil y por correo electrónico (`no-reply@dondang.cc`) cuando te den me gusta, comenten, te escriban un MD o te nombren administrador de una página.
+### Spaces (Communities)
+- Create or join thematic communities, each with its own feed, icon, category, and cover image.
+- Choose between **open** spaces or **invite-only** communities, and use quick category filters to discover new groups. ### Pages and Shared Administration
+- Create public pages for your projects, businesses, or creative work, complete with a unique `@username`, bio, location, website, avatar, and cover image.
+- **Shared Administration**: Invite others to edit your page and post on its behalf.
+- Discover pages by category, with verified pages featured at the top.
 
-### Almacenamiento transparente sin anuncios
-- **5 GB gratuitos** incluidos para subir tus fotos y archivos.
-- Plan opcional de **100 GB por 1,99 €/mes** (precio simbólico para mantener Circles libre de anuncios y rastreo) y ampliación por GB adicionales (`0,50 €/GB`).
-- Herramienta integrada para **liberar espacio** cuando quieras y **autopurgado automático** opcional.
+### Verification Badges
+Available for both **profiles** and **pages**:
+- **Individual · Blue Checkmark** (`€6.99/month`)
+- **Business · Gold Checkmark** (`€8.99/month`)
+- **Government / Public Official · Gray Checkmark** (request directly via the in-app messaging system)
 
-### En tu idioma
-- Disponible íntegramente en **Español**, **English** y **Français**.
+### Direct Messages (DMs)
+- Real-time private chat featuring a user search tool, unread message notifications, and an emoji picker.
+
+### Push and Email Notifications
+- Receive alerts on your mobile device and via email (`no-reply@dondang.cc`) when someone likes your content, leaves a comment, sends you a DM, or adds you as an administrator of a page.
+
+### Transparent, Ad-Free Storage
+- **5 GB of free storage** included for uploading your photos and files.
+- Optional **100 GB plan for €1.99/month** (a nominal fee to keep Circles free from ads and tracking), with the option to add more space at `€0.50/GB`.
+- Built-in tool to **free up space** whenever you like, plus an optional **automatic self-clearing** feature.
+
+### In Your Language
+- Fully available in **Spanish**, **English**, and **French**.
 
 ---
 
