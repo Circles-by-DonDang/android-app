@@ -26,37 +26,56 @@ Now available as an Android app (APK) and also at [https://dondang.cc](https://d
 ### A feed focused on the people you know
 - Your feed prioritizes content shared by your **circles**, your **spaces**, and the **pages you follow**.
 - Post text, photos, and emojis (**Twemoji**) using a comprehensive, category-based selector.
-- **Clickable links & Link Previews**: URLs shared in posts, comments, and DMs automatically become clickable and display rich preview cards.
-- Disable comments on your posts if you prefer, and engage in discussions using **text, emojis, or photos**.
+- **Portrait Mode & Fullscreen Image Viewer**: Photos—including tall **portrait** shots—are displayed completely without cropping on any device, and tap-to-open in a fullscreen lightbox viewer.
+- **Sharing, Reposting & Post Modal**: Copy a post URL, use native device sharing, **repost** with an optional comment to your feed or circles, or open shared links directly in a clean detail modal.
+- **Threaded Comments**: Engage in multi-level **nested comment threads** (replies on replies), like comments, and reply with text, emojis, or photos—or disable comments on your posts whenever you prefer.
+- **Clickable Links & Link Previews**: URLs shared in posts, comments, and DMs automatically become clickable and display rich preview cards.
 
 ### Spaces (Communities)
 - Create or join thematic communities, each with its own feed, icon, category, and cover image.
 - Choose between **open** spaces or **invite-only** communities, and use quick category filters to discover new groups.
+- **Member Management & Ownership Transfer**: Separate editing from member management, and transfer space ownership to another member before leaving.
 
 ### Pages and Shared Administration
 - Create public pages for your projects, businesses, or creative work, complete with a unique `@username`, bio, location, website, avatar, and cover image.
-- **Shared Administration**: Invite others to edit your page and post on its behalf.
+- **Page Identity**: Posts published by a page display the page's name, avatar, and badge directly across the feed, modals, and embeds.
+- **Shared Administration & Ownership Transfer**: Invite others to edit your page and post on its behalf, or transfer ownership.
 - Discover pages by category, with verified pages featured at the top.
 
-### Verification Badges
-Available for both **profiles** and **pages**:
+### Verification & Donor Badges
+Verification badges available for both **profiles** and **pages**:
 - **Individual · Blue Checkmark** (`€6.99/month`)
 - **Business · Gold Checkmark** (`€8.99/month`)
 - **Government / Public Official · Gray Checkmark** (request directly via the in-app verification DM inbox)
 
-### Direct Messages (DMs)
-- Real-time private chat featuring a user search tool, unread message notifications, **photo/image sending**, **clickable links with previews**, and a full **Twemoji** emoji picker.
+Cumulative **Donor Badges** displayed next to your name:
+- **Circles Donor (`Supporter`)** (`€1+`)
+- **Circles Patron (`Patron`)** (`€10+`)
+- **Gold Sponsor (`Champion`)** (`€50+`)
 
-### Automatic Push and Email Notifications
-- **Automatic Push notifications** enabled seamlessly on Web/PWA and Android, plus email alerts (`no-reply@dondang.cc`) in your preferred language when someone likes your content, leaves a comment, sends you a DM, or adds you as a page administrator.
+### Full-Screen Direct Messages (DMs) & Group Chats
+- Real-time **1:1 and group DM conversations** in a full-screen chat layout with **day dividers** and configurable **24h / 12h timestamps**.
+- Includes user search, unread message notifications, **photo/image sending** (with fullscreen viewer), **clickable links with previews**, and a full **Twemoji** emoji picker.
 
-### Transparent, Ad-Free Storage
-- **5 GB of free storage** included for uploading your photos and files.
-- Optional **100 GB plan for €1.99/month** (a nominal fee to keep Circles free from ads and tracking), with the option to add more space at `€0.50/GB` and manage your subscription directly via Stripe.
-- Built-in tool to **free up space** whenever you like, plus an optional **automatic self-clearing** feature.
+### Background Push & Email Notifications
+- **Background Push notifications** powered by an enhanced Service Worker (delivered even when the app is closed) on Web/PWA and Android, plus email alerts (`no-reply@dondang.cc`) in your preferred language.
+- Tapping a notification jumps straight to the **top of the post**, the **exact comment**, or the **exact DM message**.
 
-### In Your Language
-- Fully available in **English**, **Spanish**, and **French**, with **automatic browser/device language detection** (defaulting to English, or Spanish/French when detected).
+### Transparent, Ad-Free Storage & Voluntary Support
+- **5 GB of free storage** included for uploading your photos and files, with hard quota protection, a built-in tool to **free up space**, and optional **automatic self-clearing**.
+- Optional **100 GB plan for €1.99/month** (with extra space available at `€0.50/GB`).
+- **Voluntary Donations & Billing Portal**: Support Circles with one-time or recurring donations (monthly, quarterly, semiannual, or annual) and manage your subscriptions or donations directly through the **Stripe Billing Portal**.
+
+### Safety, Moderation & Privacy
+- **Automated Safety Filtering**: Online database filtering (**anti-porn, anti-violence, anti-gambling, and anti-bullying**), plus a client-side sensitive content filter toggle in Settings.
+- **User Controls**: Report posts or profiles, block/unblock users, and confirm account deletion with password + **Email OTP** verification.
+- **Cloudflare Turnstile**: Bot protection on login, registration, and password recovery.
+- **Legal Transparency**: Full Privacy Policy, Terms of Use, Cookie Policy, and Community Guidelines accessible in-app (`privacy-rights@dondang.cc`).
+
+### Adaptive Design & In Your Language
+- Automatic **light & dark mode** with full-bleed background gradients across mobile and desktop.
+- Fully available in **English**, **Spanish**, and **French**, with **automatic device/browser language detection** (the language selector is automatically hidden inside the Android APK to follow your device language).
 
 ---
 
+**Circles by DonDang** · [https://dondang.cc](https://dondang.cc)
