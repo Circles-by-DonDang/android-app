@@ -26,10 +26,16 @@ Now available as an Android app (APK) and also at [https://dondang.cc](https://d
 ### A feed focused on the people you know
 - Your feed prioritizes content shared by your **circles**, your **spaces**, and the **pages you follow**.
 - Post text, photos, and emojis (**Twemoji**) using a comprehensive, category-based selector.
-- **Portrait Mode & Fullscreen Image Viewer**: Photos—including tall **portrait** shots—are displayed completely without cropping on any device, and tap-to-open in a fullscreen lightbox viewer.
+- **Portrait Mode, Rounded Media & Fullscreen Image Viewer**: Photos—including tall **portrait** shots—are displayed completely without cropping and with clean rounded corners across posts, comments, modals, and DMs, and tap-to-open in a fullscreen lightbox viewer.
 - **Sharing, Reposting & Post Modal**: Copy a post URL, use native device sharing, **repost** with an optional comment to your feed or circles, or open shared links directly in a clean detail modal.
-- **Threaded Comments**: Engage in multi-level **nested comment threads** (replies on replies), like comments, and reply with text, emojis, or photos—or disable comments on your posts whenever you prefer.
+- **Threaded Comments**: Engage in multi-level **nested comment threads** (replies on replies) both inline and in the post modal, like comments, and reply with text, emojis, or photos—or disable comments on your posts whenever you prefer.
 - **Clickable Links & Link Previews**: URLs shared in posts, comments, and DMs automatically become clickable and display rich preview cards.
+
+### Circles AI
+- Built-in **Circles AI** text assistant accessible from the top sparkle button or sidebar (with native Android screen support).
+- **Free Plan**: Includes a generous percentage-based allowance that automatically regenerates every **2 hours**, alongside a **weekly** quota.
+- **Circles AI Plus (`€3.99/month`)**: Unlock unlimited chats via Stripe.
+- **Transparency**: Clearly marked as a **text-only generative AI** with no external tools and no connection to **Live World Information (LWI)**.
 
 ### Spaces (Communities)
 - Create or join thematic communities, each with its own feed, icon, category, and cover image.
@@ -54,8 +60,8 @@ Cumulative **Donor Badges** displayed next to your name:
 - **Gold Sponsor (`Champion`)** (`€50+`)
 
 ### Full-Screen Direct Messages (DMs) & Group Chats
-- Real-time **1:1 and group DM conversations** in a full-screen chat layout with **day dividers** and configurable **24h / 12h timestamps**.
-- Includes user search, unread message notifications, **photo/image sending** (with fullscreen viewer), **clickable links with previews**, and a full **Twemoji** emoji picker.
+- Real-time **1:1 and group DM conversations** in a full-screen chat layout with **day dividers**, configurable **24h / 12h timestamps**, and smooth mobile keyboard/viewport handling.
+- Includes user search, unread message notifications, **photo/image sending** (with rounded corners and fullscreen viewer), **clickable links with previews**, and a full **Twemoji** emoji picker.
 
 ### Background Push & Email Notifications
 - **Background Push notifications** powered by an enhanced Service Worker (delivered even when the app is closed) on Web/PWA and Android, plus email alerts (`no-reply@dondang.cc`) in your preferred language.
